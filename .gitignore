@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# IDE and OS files
+.idea/
+.vscode/
+.DS_Store
+
+# Datasets must never be committed (see the license agreement)
+/MPDD-2025/data/
+/MPDD-AVG-2026/MPDD-AVG2026/
+
+# Training outputs
+logs/
+/MPDD-2025/checkpoints/
+/MPDD-2025/answer_Track*/
